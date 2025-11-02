@@ -1,0 +1,21 @@
+# Ignore environment and secrets
+.env
+.venv/
+.env.*
+__pycache__/
+*.pyc
+*.pyo
+
+# IDE and editor files
+.idea/
+.vscode/
+*.iml
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Logs, cache, misc
+*.log
+.ipynb_checkpoints/
+__MACOSX/
